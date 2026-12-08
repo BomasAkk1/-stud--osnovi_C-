@@ -1,0 +1,354 @@
+{
+  "workType": "homework",
+  "releaseId": "LOYQAW",
+  "student": "Абрамов Роман",
+  "group": "9/2-РПО-25/2",
+  "version": "Mark 2.03 · 1.0 · LOYQAW",
+  "startedAt": "2026-12-08T13:49:36.9072083+03:00",
+  "updatedAt": "2026-12-08T17:38:34.3704377+03:00",
+  "tasks": {
+    "1.1": {
+      "code": "#include \u003ciostream\u003e\nint snack(int n){\n    return n*5;\n}\ndouble snack(double kg){\n    // TODO\n    return kg*20;\n}\nint snack(int n,int bonus){\n    // TODO\n    return n*5 + bonus;\n}\nint main(){\n    int mode{};\n    std::cin\u003e\u003emode;\n    if(mode==1){\n        int n{};\n        std::cin\u003e\u003en;\n        std::cout\u003c\u003csnack(n)\u003c\u003c'\\n';\n        }\n    else if(mode==2){\n        double kg{};\n        std::cin\u003e\u003ekg;\n        std::cout\u003c\u003csnack(kg)\u003c\u003c'\\n';\n    }\n    else{\n        int n{},bonus{};\n        std::cin\u003e\u003en\u003e\u003ebonus;\n        std::cout\u003c\u003csnack(n,bonus)\u003c\u003c'\\n';\n    }\nreturn 0;\n}\n",
+      "result": {
+        "status": "passed",
+        "message": "Все проверки пройдены.",
+        "codeHash": "31e899b6289dccbe613d36fcab408b9b39ed7b0d0956161ed0c64456bbfd8cad",
+        "compiler": "gcc",
+        "standard": "c++20",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Пакеты",
+            "input": "1 4\n",
+            "expected": "20\n",
+            "actual": "20\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 51,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Дробный вес",
+            "input": "2 1.5\n",
+            "expected": "30\n",
+            "actual": "30\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Целое значение типа double",
+            "input": "2 2\n",
+            "expected": "40\n",
+            "actual": "40\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 17,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Бонус",
+            "input": "3 4 7\n",
+            "expected": "27\n",
+            "actual": "27\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 15,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Нулевой пакет",
+            "input": "1 0\n",
+            "expected": "0\n",
+            "actual": "0\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Только бонус",
+            "input": "3 0 5\n",
+            "expected": "5\n",
+            "actual": "5\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          }
+        ],
+        "durationMs": 492,
+        "checkedAt": "2026-12-08T13:53:45.8999779+03:00"
+      },
+      "updatedAt": "2026-12-08T13:53:46.3924994+03:00"
+    },
+    "1.2": {
+      "code": "#include \u003ciostream\u003e\nint fine(int n,int rate){return n*rate;}\nint fine(int n){return n*4;}\nint main(){\n    int mode{},n{};\n    std::cin\u003e\u003emode\u003e\u003en;\n    if(mode==1)std::cout\u003c\u003cfine(n)\u003c\u003c'\\n';\n    else{\n    int rate{};\n        std::cin\u003e\u003erate;\n        std::cout\u003c\u003cfine(n,rate)\u003c\u003c'\\n';\n    }\n    return 0;\n}",
+      "result": {
+        "status": "passed",
+        "message": "Все проверки пройдены.",
+        "codeHash": "6d58df1d795221f9131de012b665a5947e1231baf140bf36d9f094e6f8725916",
+        "compiler": "gcc",
+        "standard": "c++20",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Обычный",
+            "input": "1 3\n",
+            "expected": "12\n",
+            "actual": "12\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 48,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Премиум-мяу",
+            "input": "2 3 7\n",
+            "expected": "21\n",
+            "actual": "21\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 19,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Тишина",
+            "input": "1 0\n",
+            "expected": "0\n",
+            "actual": "0\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Граница",
+            "input": "2 100 20\n",
+            "expected": "2000\n",
+            "actual": "2000\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 15,
+            "message": "Проверка пройдена."
+          }
+        ],
+        "durationMs": 448,
+        "checkedAt": "2026-12-08T13:59:11.9001343+03:00"
+      },
+      "updatedAt": "2026-12-08T13:59:12.3489831+03:00"
+    },
+    "2.1": {
+      "code": "#include \u003ciostream\u003e\nnamespace fridge{\nint next(){\n    static int count{0};\n    count += 1;\n    return count;\n}}\nnamespace sofa{\nint next(){\n    static int count{0};\n    count += 2;\n    return count;\n}}\nint main(){\n    int n{};\n    std::cin\u003e\u003en;\n    for(int i=0;i\u003cn;++i){\n        int code{};\n        std::cin\u003e\u003ecode;\n        if(code==1)std::cout\u003c\u003c\"Fridge: \"\u003c\u003cfridge::next()\u003c\u003c'\\n';\n        else if(code==2)std::cout\u003c\u003c\"Sofa: \"\u003c\u003csofa::next()\u003c\u003c'\\n';\n        else std::cout\u003c\u003c\"Unknown\\n\";\n        }\n    return 0;\n}\n",
+      "result": {
+        "status": "passed",
+        "message": "Все проверки пройдены.",
+        "codeHash": "53b4b0ffaf93d217426a6fe1c5b103fc64e68a589b97e8f9b882da101820b71f",
+        "compiler": "gcc",
+        "standard": "c++20",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Подозрительная активность",
+            "input": "5\n1 2 1 2 1\n",
+            "expected": "Fridge: 1\nSofa: 2\nFridge: 2\nSofa: 4\nFridge: 3\n",
+            "actual": "Fridge: 1\r\nSofa: 2\r\nFridge: 2\r\nSofa: 4\r\nFridge: 3\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 46,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Только холодильник",
+            "input": "3\n1 1 1\n",
+            "expected": "Fridge: 1\nFridge: 2\nFridge: 3\n",
+            "actual": "Fridge: 1\r\nFridge: 2\r\nFridge: 3\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Диванный марафон",
+            "input": "3\n2 2 2\n",
+            "expected": "Sofa: 2\nSofa: 4\nSofa: 6\n",
+            "actual": "Sofa: 2\r\nSofa: 4\r\nSofa: 6\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 18,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Ошибка кода",
+            "input": "4\n2 7 1 2\n",
+            "expected": "Sofa: 2\nUnknown\nFridge: 1\nSofa: 4\n",
+            "actual": "Sofa: 2\r\nUnknown\r\nFridge: 1\r\nSofa: 4\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Один визит",
+            "input": "1\n1\n",
+            "expected": "Fridge: 1\n",
+            "actual": "Fridge: 1\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 17,
+            "message": "Проверка пройдена."
+          }
+        ],
+        "durationMs": 468,
+        "checkedAt": "2026-12-08T14:28:15.0887504+03:00"
+      },
+      "updatedAt": "2026-12-08T14:28:15.5580541+03:00"
+    },
+    "2.2": {
+      "code": "// A: два кандидата\nint feed(int a,double b){return 1;}\nint feed(double a,int b){return 2;}\n// feed(2,3);\n// B\nint fish{100};\n// Внутри main:\n// int fish{5};\n// {int fish{1};std::cout\u003c\u003cfish\u003c\u003c'\\n';}\n// std::cout\u003c\u003cfish\u003c\u003c'\\n'\u003c\u003c::fish\u003c\u003c'\\n';\n// C\nusing Cats=int;\nusing Fish=int;\n// void count(Cats x){}\n// void count(Fish x){}\n// D\n// int entered{}; std::cin\u003e\u003eentered;\n// constexpr int lunch{entered};\n",
+      "updatedAt": "0001-01-01T00:00:00Z"
+    },
+    "3.1": {
+      "code": "#include \u003ciostream\u003e\nenum class Delivery : int { Lazy=1, Normal=2, Rocket=4 };\nbool isKnown(int code){\n    return code == static_cast\u003cint\u003e(Delivery::Lazy) ||\n           code == static_cast\u003cint\u003e(Delivery::Normal) ||\n           code == static_cast\u003cint\u003e(Delivery::Rocket);\n}\n\nvoid printDelivery(Delivery d){\n    case Delivery::Lazy:\n        std::cout \u003c\u003c \"Tomorrow\\n\";\n        break;\n\n    case Delivery::Normal:\n        std::cout \u003c\u003c \"Today\\n\";\n        break;\n\n    case Delivery::Rocket:\n        std::cout \u003c\u003c \"Launch\\n\";\n        break;\n\n        default:\n            std::cout \u003c\u003c \"Unknown delivery\\n\";\n            break;\n}\n\nint main(){int code{};\n    int code{};\n    if (!(std::cin \u003e\u003e code)) {\n        std::cout \u003c\u003c \"Input error\\n\";\n        return 0;\n    }\n\n    if (!isKnown(code)) {\n        std::cout \u003c\u003c \"Unknown delivery\\n\";\n        return 0;\n    }\n\n    printDelivery(static_cast\u003cDelivery\u003e(code));\n    return 0;\n}\n",
+      "result": {
+        "status": "failed",
+        "message": "Программа не собрана. Исправьте ошибки компиляции.",
+        "codeHash": "824d9d26bdce4d0f47b79a5fd29f9b3e33530231300a58a33d6edbab370e8765",
+        "compiler": "gcc",
+        "standard": "c++20",
+        "compilation": "C:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp: In function 'void printDelivery(Delivery)':\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:10:5: error: case label 'Delivery::Lazy' not within a switch statement\n   10 |     case Delivery::Lazy:\n      |     ^~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:12:9: error: break statement not within loop or switch\n   12 |         break;\n      |         ^~~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:14:5: error: case label 'Delivery::Normal' not within a switch statement\n   14 |     case Delivery::Normal:\n      |     ^~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:16:9: error: break statement not within loop or switch\n   16 |         break;\n      |         ^~~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:18:5: error: case label 'Delivery::Rocket' not within a switch statement\n   18 |     case Delivery::Rocket:\n      |     ^~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:20:9: error: break statement not within loop or switch\n   20 |         break;\n      |         ^~~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:22:9: error: case label not within a switch statement\n   22 |         default:\n      |         ^~~~~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:24:13: error: break statement not within loop or switch\n   24 |             break;\n      |             ^~~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:9:29: warning: unused parameter 'd' [-Wunused-parameter]\n    9 | void printDelivery(Delivery d){\n      |                    ~~~~~~~~~^\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp: In function 'int main()':\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:28:9: error: redeclaration of 'int code'\n   28 |     int code{};\n      |         ^~~~\nC:\\Users\\BOMAS_~1\\AppData\\Local\\Temp\\universal-trainer-job-2535419403\\student.cpp:27:16: note: 'int code' previously declared here\n   27 | int main(){int code{};\n      |                ^~~~",
+        "cases": [],
+        "durationMs": 277,
+        "checkedAt": "2026-12-08T17:38:34.092495+03:00"
+      },
+      "updatedAt": "2026-12-08T17:38:34.3704377+03:00"
+    },
+    "3.2": {
+      "code": "#include \u003ciostream\u003e\n\nenum class Command : int { Snack=1, Meeting=2, Nap=3 };\nenum class Mood { Calm, Happy, Grumpy };\n\nbool isKnown(int code) {\n    return code == static_cast\u003cint\u003e(Command::Snack) ||\n           code == static_cast\u003cint\u003e(Command::Meeting) ||\n           code == static_cast\u003cint\u003e(Command::Nap);\n}\n\nMood apply(Command command, Mood mood) {\n    switch (command) {\n        case Command::Snack:\n            return Mood::Happy;\n\n        case Command::Meeting:\n            return Mood::Grumpy;\n\n        case Command::Nap:\n            return Mood::Calm;\n\n        default:\n            return mood;\n    }\n}\n\nvoid printMood(Mood mood) {\n    switch (mood) {\n        case Mood::Calm:\n            std::cout \u003c\u003c \"Calm\\n\";\n            break;\n\n        case Mood::Happy:\n            std::cout \u003c\u003c \"Happy\\n\";\n            break;\n\n        case Mood::Grumpy:\n            std::cout \u003c\u003c \"Grumpy\\n\";\n            break;\n\n        default:\n            break;\n    }\n}\n\nint main() {\n    int n{};\n    std::cin \u003e\u003e n;\n\n    Mood mood{Mood::Calm};\n\n    for (int i = 0; i \u003c n; ++i) {\n        int code{};\n        std::cin \u003e\u003e code;\n\n        if (!isKnown(code)) {\n            std::cout \u003c\u003c \"Unknown\\n\";\n            continue;\n        }\n\n        mood = apply(static_cast\u003cCommand\u003e(code), mood);\n        printMood(mood);\n    }\n\n    std::cout \u003c\u003c \"Final: \";printMood(mood);\n\n    return 0;\n}\n",
+      "result": {
+        "status": "passed",
+        "message": "Все проверки пройдены.",
+        "codeHash": "c30b57331db05e2b6c20f78a8b0b5e790258af51e4958e380fc1246b6107f436",
+        "compiler": "gcc",
+        "standard": "c++20",
+        "compilation": "",
+        "cases": [
+          {
+            "name": "Рабочий день",
+            "input": "5\n1 2 9 3 1\n",
+            "expected": "Happy\nGrumpy\nUnknown\nCalm\nHappy\nFinal: Happy\n",
+            "actual": "Happy\r\nGrumpy\r\nUnknown\r\nCalm\r\nHappy\r\nFinal: Happy\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 51,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Без совещаний",
+            "input": "0\n",
+            "expected": "Final: Calm\n",
+            "actual": "Final: Calm\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 18,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Два совещания",
+            "input": "2\n2 2\n",
+            "expected": "Grumpy\nGrumpy\nFinal: Grumpy\n",
+            "actual": "Grumpy\r\nGrumpy\r\nFinal: Grumpy\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Неведомая команда",
+            "input": "3\n1 0 -7\n",
+            "expected": "Happy\nUnknown\nUnknown\nFinal: Happy\n",
+            "actual": "Happy\r\nUnknown\r\nUnknown\r\nFinal: Happy\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Сон",
+            "input": "2\n2 3\n",
+            "expected": "Grumpy\nCalm\nFinal: Calm\n",
+            "actual": "Grumpy\r\nCalm\r\nFinal: Calm\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 16,
+            "message": "Проверка пройдена."
+          },
+          {
+            "name": "Один перекус",
+            "input": "1\n1\n",
+            "expected": "Happy\nFinal: Happy\n",
+            "actual": "Happy\r\nFinal: Happy\r\n",
+            "stderr": "",
+            "passed": true,
+            "exit": 0,
+            "expectedExit": 0,
+            "durationMs": 15,
+            "message": "Проверка пройдена."
+          }
+        ],
+        "durationMs": 484,
+        "checkedAt": "2026-12-08T17:38:24.0470453+03:00"
+      },
+      "updatedAt": "2026-12-08T17:38:24.5325022+03:00"
+    },
+    "4.1": {
+      "code": "#include \u003ciostream\u003e\nusing CookieCount=int;\nusing Money=int;\nnamespace settings{\n    // TODO: границы и цены.\n}\nbool isValid(CookieCount count){\n    // TODO\n    return false;\n}\nMoney total(CookieCount count){\n    // TODO\n    return -1;\n}\nint main(){int entered{};\n    // TODO\n    return 0;\n}\n",
+      "updatedAt": "0001-01-01T00:00:00Z"
+    },
+    "4.2": {
+      "code": "#include \u003ciostream\u003e\nusing Code=int;\nenum class Action : int { Launch=1, Snack=3 };\nenum class State : int { Ready=1, Sleep=3 };\nnamespace settings{\n    // TODO\n}\nbool isKnown(Code code){\n    // TODO\n    return false;\n}\nnamespace station{\nvoid show(Action a){\n    // TODO\n}\nvoid show(State s){\n    // TODO\n}}\nint main(){int mode{},entered{};\n    // TODO\n    return 0;\n}\n",
+      "updatedAt": "0001-01-01T00:00:00Z"
+    }
+  }
+}
